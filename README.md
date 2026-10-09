@@ -1,5 +1,3 @@
-# 
-
 
 <div align="center">
 
@@ -27,7 +25,7 @@
 > Diff-Aid improves complex text-to-image prompt following by learning a lightweight inference-time controller that adaptively modulates text-image interactions across tokens, transformer blocks, and denoising timesteps.
 
 <img src="assets/figures/teaser.png" alt="Diff-Aid teaser" width="95%">
-</p>
+</div>
 
 ## 📢 News
 

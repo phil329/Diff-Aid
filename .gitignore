@@ -35,12 +35,6 @@ geneval_results/
 *.npz
 *.onnx
 
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.mp4
-*.gif
 
 debug*.ipynb
 *.log
